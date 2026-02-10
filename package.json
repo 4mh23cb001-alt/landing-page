@@ -1,0 +1,9 @@
+{
+  "name": "orbit-store",
+  "version": "1.0.0",
+  "description": "Orbit Store landing page with a realtime Node.js backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
